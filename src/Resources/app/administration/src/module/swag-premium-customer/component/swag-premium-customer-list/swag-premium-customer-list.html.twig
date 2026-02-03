@@ -1,0 +1,25 @@
+<sw-page class="swag-premium-customer-list">
+  <template #smart-bar-header>
+        <h2>
+            {{ $tc('swag-premium-customer.list.textPremiumCustomerOverview') }}
+        </h2>
+    </template>
+
+    <template #content>
+      <mt-loader v-if="isLoading" />
+
+      <mt-empty-state
+          v-else-if="!premiumCustomers?.length"
+          icon="solid-users"
+          :headline="$t('sw-empty-state.messageNoResultTitle')"
+          :description="$t('swag-premium-customer.list.messageEmpty')"
+      />
+
+      <sw-entity-listing
+        v-else
+        :data-source="premiumCustomers"
+        :columns="premiumCustomerColumns"
+        :repository="customerRepository"
+      />
+    </template>
+</sw-page>

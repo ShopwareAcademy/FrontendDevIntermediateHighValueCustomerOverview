@@ -1,0 +1,12 @@
+    {
+    "swag-premium-customer": {
+        "general": {
+            "mainMenuItemGeneral": "Premium Customers",
+            "descriptionTextModule": "Manage Premium Customers here"
+        },
+        "list": {
+            "textPremiumCustomerOverview": "Premium Customers Overview",
+            "messageEmpty": "No premium customers yet"
+        }
+    }
+}
