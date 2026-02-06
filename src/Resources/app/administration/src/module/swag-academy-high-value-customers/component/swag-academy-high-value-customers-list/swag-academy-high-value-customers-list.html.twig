@@ -1,0 +1,40 @@
+<sw-page class="swag-academy-high-value-customers-list">
+    <template #smart-bar-header>
+        <h2>
+            {{ $t('swag-academy-high-value-customers.list.textHighValueCustomersOverview') }}
+        </h2>
+    </template>
+
+    <template #content>
+        <mt-loader v-if="isLoading"/>
+
+        <mt-empty-state
+            v-else-if="!highValueCustomers?.length"
+            icon="solid-users"
+            :headline="$t('sw-empty-state.messageNoResultTitle')"
+            :description="$t('swag-academy-high-value-customers.list.messageEmpty')"
+        />
+
+        <sw-entity-listing
+            v-else
+            :data-source="highValueCustomers"
+            :columns="highValueCustomersColumns"
+            :repository="customerRepository"
+        >
+            <template #column-lastOrderDate="{ item }">
+                <span v-if="dateFilter && item.lastOrderDate">
+                    {{ dateFilter(item.lastOrderDate, {
+                        year: 'numeric',
+                        month: '2-digit',
+                        day: '2-digit',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    }) }}
+                </span>
+                <span v-else>
+                   {{ item.lastOrderDate }}
+               </span>
+            </template>
+        </sw-entity-listing>
+    </template>
+</sw-page>

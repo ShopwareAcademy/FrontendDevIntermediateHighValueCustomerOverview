@@ -1,12 +1,12 @@
-{   
-    "swag-premium-customer": {
-        "general": {
-            "mainMenuItemGeneral": "Premium Kunden",
-            "descriptionTextModule": "Verwalte Premium Kunden hier"
-        },
-        "list": {
-            "textPremiumCustomerOverview": "Premium Kunden Übersicht",
-            "messageEmpty": "Noch keine Premium Kunden"
-        }
+{
+  "swag-academy-high-value-customers": {
+    "general": {
+      "mainMenuItemGeneral": "Wertstarke Kunden",
+      "descriptionTextModule": "Verwalte wertstarke Kunden hier"
+    },
+    "list": {
+      "textHighValueCustomersOverview": "Übersicht wertstarker Kunden",
+      "messageEmpty": "Noch keine wertstarken Kunden vorhanden"
     }
+  }
 }
